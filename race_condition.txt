@@ -1,0 +1,20 @@
+[+] signup:   api/v1/signup
+[+] veryfi:   api/v1/verify
+[+] signin:   api/v1/signin
+[+] refresh:  api/v1/refresh
+
+[+] POST:     api/v1/assistant
+[+] GET:      api/v1/assistant
+[+] DELETE:   api/v1/assistant
+
+[+] POST:     api/v1/assistant/settings
+[+] GET:      api/v1/assistant/settings
+
+[+] POST:     api/v1/channel
+[+] GET:      api/v1/channel
+[+] DELETE:   api/v1/channel
+
+[+] POST:     api/v1/channel/toggle
+[+] POST:     api/v1/channel/settings
+[+] GET:      api/v1/channel/settings
+[+] GET:      api/v1/channel/avito/callback
